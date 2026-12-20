@@ -2,9 +2,15 @@
 
 **在电影工坊上传一份剧本，整理角色和场景，编排图片与视频分镜，确认后一次勾选多组视频批量生成。** 已有素材也可以直接拖进无限画布，自行搭建出图或视频流程。
 
-适合制作 AI 短剧、动画故事、古诗短片、宣传片样片和分镜预演。软件可免费下载使用。有可用免费额度时，可以用自己的豆包账号生成视频，用自己的 GPT 账号生成图片。付费视频模型是可选项。
+适合制作 AI 短剧、动画故事、古诗短片、宣传片样片和分镜预演。**软件全部功能免费使用**，包括电影工坊、无限画布、资产管理、导演助手和配音工作台。豆包视频和 GPT 图片可使用各自账号提供的免费额度；付费模型按所选服务另计。
 
-[下载 Mac 版（Apple 芯片）](https://github.com/674316/muhou-infinite-canvas/releases/download/v0.9.77/MuhouCanvas-0.9.77-mac-arm64.dmg) · [下载 Windows 版（x64）](https://github.com/674316/muhou-infinite-canvas/releases/download/v0.9.77/MuhouCanvas-0.9.77-win-x64.exe) · [查看最新发行版](https://github.com/674316/muhou-infinite-canvas/releases/latest)
+[下载 Mac 版（Apple 芯片）](https://github.com/674316/muhou-canvas/releases/download/v0.9.77/MuhouCanvas-0.9.77-mac-arm64.dmg) · [下载 Windows 版（x64）](https://github.com/674316/muhou-canvas/releases/download/v0.9.77/MuhouCanvas-0.9.77-win-x64.exe) · [查看最新发行版](https://github.com/674316/muhou-canvas/releases/latest)
+
+## 50 秒介绍视频
+
+[![幕后无限画布实录，点击下载介绍视频](muhou-canvas.jpg)](https://github.com/674316/muhou-canvas/releases/download/v0.9.77/muhou-canvas-intro.mp4)
+
+[下载介绍视频（MP4）](https://github.com/674316/muhou-canvas/releases/download/v0.9.77/muhou-canvas-intro.mp4) · 演示角色资产、图片分镜和视频节点如何在画布上连接。录像取自早期版本，界面以当前安装包为准。
 
 ## 电影工坊｜从剧本到一键批量做视频
 
@@ -20,6 +26,8 @@
 
 有连贯动作的段落，可按需要选择硬切、技巧性转场或首尾帧接续。使用首尾帧接续时，系统先生成前一段，再截取尾帧供下一段参考。各段成品可下载，交给后期剪辑。
 
+![电影工坊在确认剧本后整理资产、图片分镜和视频组](muhou-canvas-workshop.jpg)
+
 ### 导演助手与创作 Skill
 
 工坊的文字分析可用本机 **Codex CLI** 或 **豆包工作 CLI**。可以组合故事分析、剧本分集、角色设定、图片分镜、视频分镜与连续性检查规则，也可导入和编辑自己的 Skill。导演助手可在工坊修改剧本，也可按选中的画布节点定向修改提示词。
@@ -30,7 +38,7 @@
 | --- | --- | --- |
 | **豆包生成视频** | 在「账号池」添加并登录自己的豆包账号，在电影工坊或视频节点选豆包模型，设置画幅、时长和参考素材，提交生成。 | 使用豆包给该账号提供的免费额度。能用的模型、每天可生成多少以及付费模型权限，以豆包页面显示为准。 |
 | **GPT 生成图片** | 在「账号池」添加并登录自己的 GPT 账号，选择「GPT 图片」。可用于角色设定、场景图、图片分镜和画布节点生图，支持按可用额度排队生成。 | 使用 ChatGPT 网页账号的图片生成权限。有免费图片额度时可直接使用；额度、参考图限制和高画质能力随账号变化。 |
-| **付费模型** | 在「API接口」查看积分及兑换入口。选模时可查看支持的生成方式、参考素材数量、可用时长，以及服务商提供的运行统计；提交前确认报价。 | 自愿使用的积分生成。软件可免费下载使用，付费模型按实际报价扣积分。 |
+| **付费模型** | 在「API接口」查看积分及兑换入口。选模时可查看支持的生成方式、参考素材数量、可用时长，以及服务商提供的运行统计；提交前确认报价。 | 自愿使用的积分生成。付费模型按实际报价扣积分。 |
 
 GPT 图片登录与电影工坊的 Codex CLI 登录是两套配置。已有豆包或 GPT 网页账号时，可先从一个图片或视频节点测试额度，再批量提交。
 
@@ -45,7 +53,7 @@ GPT 图片登录与电影工坊的 Codex CLI 登录是两套配置。已有豆�
 
 - **Mac**。下载 Apple 芯片版 DMG，把「幕后无限画布」拖入「应用程序」。DMG 内附安装与完整性验证说明。
 - **Windows**。下载 x64 EXE，退出旧版应用后运行安装包。若旧版一键安装 Codex 提示 `EPERM`，请升级到 0.9.77 后重新安装 Codex。
-- **校验下载**。安装包的 SHA-256 值见 [校验文件](https://github.com/674316/muhou-infinite-canvas/releases/download/v0.9.77/SHA256SUMS.txt)。
-- **反馈问题**。在软件内打开「更新与帮助」，或前往 [GitHub Issues](https://github.com/674316/muhou-infinite-canvas/issues)。附上系统和软件版本、复现步骤及脱敏截图，请勿提交登录信息、兑换码或 API 密钥。
+- **校验下载**。安装包的 SHA-256 值见 [校验文件](https://github.com/674316/muhou-canvas/releases/download/v0.9.77/SHA256SUMS.txt)。
+- **反馈问题**。在软件内打开「更新与帮助」，或前往 [GitHub Issues](https://github.com/674316/muhou-canvas/issues)。附上系统和软件版本、复现步骤及脱敏截图，请勿提交登录信息、兑换码或 API 密钥。
 
 创作工作流参考了 [Drama Skills](https://github.com/zenstory-ai/drama-skills)、[烁皓 Skills](https://github.com/eternityspring/shuohao-skills) 和 [漫剧老李导演套装](https://github.com/lixiaoxiao9888-create/manju-laoli-skill)。相关许可和来源随程序分发。
